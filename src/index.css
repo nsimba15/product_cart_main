@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+:root{
+
+  --Red: hsl(14, 86%, 42%);
+  --RedHover: hsl(14, 94%, 32%);
+  --Green: hsl(159, 69%, 38%);
+  --large: 150px;
+  --Rose-50: hsl(20, 50%, 98%);
+  --Rose-100: hsl(13, 31%, 94%);
+  --Rose-300: hsl(14, 25%, 72%);
+  --Rose-400: hsl(7, 20%, 60%);
+  --Rose-500: hsl(12, 20%, 44%);
+  --Rose-900: hsl(14, 65%, 9%);
+}
+
+@layer base{
+
+  body{
+    font-family: 'Red Hat Text';
+    background-color: var(--Rose-100);
+  }
+  .container{
+    width: 90rem;
+    max-width: 99rem;
+    margin: 2rem auto;
+  }
+}
+
+@layer components{
+  .btn { @apply absolute shadow-lg flex bg-(--Rose-50) items-center text-sm gap-2 px-5 py-2 rounded-full capitalize font-semibold text-(--Rose-500) cursor-pointer -bottom-8.5 left-1/2 -translate-x-1/2 -translate-y-1/2 border border-(--Rose-400)}
+}
+
+
+/* .loader {
+  margin: 0 auto;
+  width: 20px;
+  padding: 3px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--Red);
+  --_m: 
+    conic-gradient(#0000 10%,#000),
+    linear-gradient(#000 0 0) content-box;
+  -webkit-mask: var(--_m);
+          mask: var(--_m);
+  -webkit-mask-composite: source-out;
+          mask-composite: subtract;
+  animation: l3 1s infinite linear;
+}
+@keyframes l3 {to{transform: rotate(1turn)}} */
